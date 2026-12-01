@@ -1,0 +1,17 @@
+{
+  "name": "Ooz Plans",
+  "short_name": "Ooz Plans",
+  "description": "خطط الدروس الأسبوعية للمدرسة — The school's weekly lesson plans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F4FD",
+  "theme_color": "#221B63",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
